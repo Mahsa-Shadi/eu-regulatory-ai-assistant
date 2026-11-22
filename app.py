@@ -1,10 +1,16 @@
 import streamlit as st
-from rag import retrieve, generate_answer, LLMError, is_refusal, verify_answer
+from rag import retrieve, generate_answer, LLMError, is_refusal, verify_answer, build_index
 
 st.set_page_config(
     page_title="EU Regulatory AI Assistant",
     layout="wide"
 )
+
+@st.cache_resource(show_spinner="Building the knowledge base...")
+def ensure_index():
+    build_index()
+
+ensure_index()
 
 st.title("EU Regulatory AI Assistant")
 st.caption("A Retrieval-Augmented Generation (RAG) assistant for EU AI Act Article 5.")
