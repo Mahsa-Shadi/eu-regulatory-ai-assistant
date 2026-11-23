@@ -27,7 +27,7 @@ if st.button("Ask"):
             with st.spinner("Generating answer..."):
                 answer, context = generate_answer(question)
         except LLMError:
-            st.error("The language model is currently unavailable. Please try again.")
+            st.error("The language model is currently unavailable. This demo uses a free shared model with a daily limit, which may have been reached, so please try again later or watch the demo video in the README.")
             answer = None
 
         if answer:
