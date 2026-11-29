@@ -10,6 +10,13 @@ https://github.com/user-attachments/assets/ecffd99d-5d32-4060-8d5b-ff5fca25e2f2
 
 A short video of the local Streamlit app (README copy compressed to 720p). It shows an answerable question, an off-topic question, and the known limitations.
 
+**Live demo:** https://eu-regulatory-ai-assistant-ndcxjbzesdnsaye7trnwn7.streamlit.app/
+
+The hosted demo runs on Streamlit Community Cloud's free tier:
+- After about 12 hours without visitors the app goes to sleep. The first visitor may need to wake it, which takes a short while.
+- It uses one free OpenRouter model with a daily request limit shared by all visitors. If the limit has been reached, the app shows a message that the language model is unavailable; the demo video above shows the app in use.
+- The hosted app is deployed from the `deploy-attempt` branch, which is updated from `main` when the live app changes.
+
 **What the app shows**
 - The generated answer, based on retrieved passages from Article 5.
 - A verdict from an LLM judge (`GROUNDED` / `NOT_GROUNDED`). The judge is another LLM and has not been independently validated.
@@ -22,7 +29,7 @@ A short video of the local Streamlit app (README copy compressed to 720p). It sh
 
 **Known limitations**
 - The generator sometimes refuses answerable questions: 1 of 15 in the latest full evaluation run (Nov 1, v2) and up to 3 of 15 in earlier runs, on a 20-question test set with the free hosted model `nvidia/nemotron-3.5-lightning:free`.
-- The app runs locally only and covers Article 5 only. It is a portfolio project, not legal advice.
+- The app covers Article 5 only. It is a portfolio project, not legal advice.
 
 ## Project Overview
 
@@ -226,7 +233,7 @@ The reported results are based on individual evaluation runs and should be treat
 
 ## Setup and Usage
 
-**Tested on macOS with Python 3.13.** The pinned dependencies in `requirements.txt` include platform-specific packages, so installation on other operating systems may require adjustments.
+**Developed on macOS with Python 3.13.** `requirements.txt` lists only the packages the app needs; the hosted version installs it on Streamlit Community Cloud with Python 3.13. `requirements-notebook.txt` adds what `exploration.ipynb` needs (the notebook also needs the Ollama application and a local model, which pip cannot install). `requirements-macos-freeze.txt` is a record of the full macOS environment and is not needed for installation.
 
 ### 1. Clone the repository
 
@@ -270,13 +277,13 @@ python test_openrouter.py
 
 This script reads `OPENROUTER_API_KEY` and `LLM_MODEL` from `.env` and sends one simple request to verify that the API key and model work.
 
-### 6. Build the vector store
+### 6. (Optional) Build the vector store manually
 
 ```bash
 python -c "from rag import build_index; build_index()"
 ```
 
-Run this from the project root, after step 4. The embedding model is downloaded automatically the first time it loads (an internet connection is needed). `build_index()` creates the ChromaDB store in `vector_store/` only if it is empty. The Streamlit app does not build the index itself, so this step is required before launching it.
+Run this from the project root, after step 4. `build_index()` creates the ChromaDB store in `vector_store/` only if it is empty. The Streamlit app, `try_it.py` and `run_eval.py` all build the index automatically if it is missing, so this step is only needed if you want to build it ahead of time. The embedding model is downloaded automatically the first time it loads (an internet connection is needed), so the first launch takes longer.
 
 ### 7. Run the Streamlit app
 
