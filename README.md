@@ -25,7 +25,7 @@ The hosted demo runs on Streamlit Community Cloud's free tier:
 
 **How to read the demo**
 - The answerable demo question ("How can a social score lead to unfair treatment of people?") was chosen because it was answered and judged `GROUNDED` in all 4 saved evaluation runs. It does not represent typical behaviour.
-- The off-topic question ("What is the capital of Germany?") is a demo example and is not part of the 20-question evaluation set.
+- The off-topic question ("What is the capital of Germany?") is also one of the 5 unanswerable questions in the 20-question evaluation set, where the system is expected to refuse.
 
 **Known limitations**
 - The generator sometimes refuses answerable questions: 1 of 15 in the latest full evaluation run (Nov 1, v2) and up to 3 of 15 in earlier runs, on a 20-question test set with the free hosted model `nvidia/nemotron-3.5-lightning:free`.
