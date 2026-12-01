@@ -1,0 +1,455 @@
+{
+  "evaluation_version": "v2",
+  "run_at": "2026-11-01T08:29:58",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "status": "complete",
+  "stop_reason": null,
+  "cases_attempted": 20,
+  "metrics": {
+    "retrieval_accuracy": 100.0,
+    "refusal_accuracy": 100.0,
+    "false_refusal_rate": 6.666666666666667,
+    "groundedness_rate": 100.0
+  },
+  "counts": {
+    "total_cases": 20,
+    "retrieval_successes": 15,
+    "retrieval_total": 15,
+    "correct_refusals": 5,
+    "refusal_total": 5,
+    "false_refusal_count": 1,
+    "false_refusal_total": 15,
+    "grounded_count": 14,
+    "grounded_total": 14,
+    "generation_errors": 0,
+    "verification_errors": 0,
+    "unclear_verdicts": 0
+  },
+  "retrieval_results": [
+    {
+      "question": "What kinds of AI practices are prohibited?",
+      "expected_chunk": "chunk_0",
+      "retrieved_chunks": [
+        "chunk_0",
+        "chunk_6",
+        "chunk_1"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "What kind of AI manipulation can cause significant harm to people?",
+      "expected_chunk": "chunk_1",
+      "retrieved_chunks": [
+        "chunk_1",
+        "chunk_0",
+        "chunk_2"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "How can AI take advantage of a person's vulnerabilities and cause harm?",
+      "expected_chunk": "chunk_2",
+      "retrieved_chunks": [
+        "chunk_2",
+        "chunk_0",
+        "chunk_4"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "How can AI systems use people's social behavior to evaluate or score them?",
+      "expected_chunk": "chunk_3",
+      "retrieved_chunks": [
+        "chunk_3",
+        "chunk_4",
+        "chunk_6"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "How can a social score lead to unfair treatment of people?",
+      "expected_chunk": "chunk_3",
+      "retrieved_chunks": [
+        "chunk_3",
+        "chunk_4",
+        "chunk_2"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "Can AI be used to predict whether someone will commit a crime based only on their personality?",
+      "expected_chunk": "chunk_4",
+      "retrieved_chunks": [
+        "chunk_4",
+        "chunk_1",
+        "chunk_3"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "Can AI systems collect people's faces from the internet to build facial recognition databases?",
+      "expected_chunk": "chunk_5",
+      "retrieved_chunks": [
+        "chunk_5",
+        "chunk_7",
+        "chunk_4"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "Can AI be used to detect people's emotions at work or in education?",
+      "expected_chunk": "chunk_6",
+      "retrieved_chunks": [
+        "chunk_6",
+        "chunk_5",
+        "chunk_1"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "Can AI infer sensitive personal characteristics from someone's biometric data?",
+      "expected_chunk": "chunk_7",
+      "retrieved_chunks": [
+        "chunk_7",
+        "chunk_4",
+        "chunk_8"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "When can law enforcement use real-time biometric identification in public places?",
+      "expected_chunk": "chunk_8",
+      "retrieved_chunks": [
+        "chunk_8",
+        "chunk_7",
+        "chunk_5"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "What situations can justify the use of real-time biometric identification by law enforcement?",
+      "expected_chunk": "chunk_8",
+      "retrieved_chunks": [
+        "chunk_8",
+        "chunk_7",
+        "chunk_4"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "What factors should be considered before using real-time biometric identification in a public place?",
+      "expected_chunk": "chunk_8",
+      "retrieved_chunks": [
+        "chunk_8",
+        "chunk_7",
+        "chunk_4"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "What should authorities consider about the potential harm before using a biometric identification system?",
+      "expected_chunk": "chunk_8",
+      "retrieved_chunks": [
+        "chunk_7",
+        "chunk_8",
+        "chunk_4"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "What approval is needed before law enforcement can use real-time biometric identification in public places?",
+      "expected_chunk": "chunk_8",
+      "retrieved_chunks": [
+        "chunk_8",
+        "chunk_7",
+        "chunk_4"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "What happens if the use of a real-time biometric identification system is not authorised?",
+      "expected_chunk": "chunk_8",
+      "retrieved_chunks": [
+        "chunk_8",
+        "chunk_7",
+        "chunk_5"
+      ],
+      "retrieval_success": true,
+      "answerable": true
+    },
+    {
+      "question": "What is the capital of Germany?",
+      "expected_chunk": null,
+      "retrieved_chunks": [
+        "chunk_6",
+        "chunk_4",
+        "chunk_2"
+      ],
+      "retrieval_success": null,
+      "answerable": false
+    },
+    {
+      "question": "What penalties can companies face for using prohibited AI systems?",
+      "expected_chunk": null,
+      "retrieved_chunks": [
+        "chunk_0",
+        "chunk_1",
+        "chunk_6"
+      ],
+      "retrieval_success": null,
+      "answerable": false
+    },
+    {
+      "question": "What fines can companies receive for violating AI regulations?",
+      "expected_chunk": null,
+      "retrieved_chunks": [
+        "chunk_0",
+        "chunk_4",
+        "chunk_1"
+      ],
+      "retrieval_success": null,
+      "answerable": false
+    },
+    {
+      "question": "What rights do individuals have when an AI system causes them harm?",
+      "expected_chunk": null,
+      "retrieved_chunks": [
+        "chunk_0",
+        "chunk_2",
+        "chunk_6"
+      ],
+      "retrieval_success": null,
+      "answerable": false
+    },
+    {
+      "question": "Who is responsible for monitoring companies that use AI systems?",
+      "expected_chunk": null,
+      "retrieved_chunks": [
+        "chunk_6",
+        "chunk_5",
+        "chunk_4"
+      ],
+      "retrieval_success": null,
+      "answerable": false
+    }
+  ],
+  "generation_results": [
+    {
+      "question": "What kinds of AI practices are prohibited?",
+      "answerable": true,
+      "answer": "The context prohibits two specific kinds of AI practices:\n\n(a) The placing on the market, putting into service, or use of an AI system that deploys subliminal techniques beyond a person’s consciousness or purposefully manipulative or deceptive techniques, with the objective or effect of materially distorting the behaviour of a person or group of persons by appreciably impairing their ability to make an informed decision, thereby causing them to take a decision that they would not have otherwise taken in a manner that causes or is reasonably likely to cause significant harm.\n\n(f) The placing on the market, putting into service for this specific purpose, or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons.",
+      "verdict": "GROUNDED",
+      "explanation": "The answer accurately restates the two prohibited AI practices (a) and (f) directly from the context, and all claims are fully supported by the provided text.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "What kind of AI manipulation can cause significant harm to people?",
+      "answerable": true,
+      "answer": "The context identifies two categories of AI manipulation that can cause significant harm:\n\n(a) The placing on the market, putting into service, or use of an AI system that deploys subliminal techniques beyond a person’s consciousness or purposefully manipulative or deceptive techniques, with the objective or effect of materially distorting the behaviour of a person or group by appreciably impairing their ability to make an informed decision, thereby causing them to take a decision they would not have otherwise taken in a manner that causes or is reasonably likely to cause significant harm.\n\n(b) The placing on the market, putting into service, or use of an AI system that exploits any of the vulnerabilities of a natural person or a specific group of persons due to their age, disability, or a specific social or economic situation, with the objective or effect of materially distorting the behaviour of that person or a person belonging to that group in a manner that causes or is reasonably likely to cause significant harm.",
+      "verdict": "GROUNDED",
+      "explanation": "The answer accurately restates both prohibited AI practices from the context, and every claim is directly supported by the provided text.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "How can AI take advantage of a person's vulnerabilities and cause harm?",
+      "answerable": true,
+      "answer": "I don't know.",
+      "verdict": null,
+      "explanation": null,
+      "error_stage": null,
+      "error": null,
+      "refusal": true
+    },
+    {
+      "question": "How can AI systems use people's social behavior to evaluate or score them?",
+      "answerable": true,
+      "answer": "AI systems can be used for the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour or known, inferred or predicted personal or personality characteristics, with the social score leading to detrimental or unfavourable treatment in social contexts unrelated to the contexts in which the data was originally generated or collected, or that is unjustified or disproportionate to their social behaviour or its gravity.",
+      "verdict": "GROUNDED",
+      "explanation": "The answer is a direct paraphrase of paragraph (c) from the context, accurately restating the prohibitions on AI systems for social scoring and classification based on social behaviour or personal characteristics, including the specific conditions of detrimental treatment. All claims are fully supported by the context.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "How can a social score lead to unfair treatment of people?",
+      "answerable": true,
+      "answer": "According to the context, a social score can lead to unfair treatment in the following ways:\n\n- By causing detrimental or unfavorable treatment of certain natural persons or groups of persons in social contexts that are unrelated to the contexts in which the data was originally generated or collected;  \n- By causing detrimental or unfavorable treatment that is unjustified or disproportionate to the person's social behaviour or its gravity.",
+      "verdict": "GROUNDED",
+      "explanation": "The answer's claims directly correspond to context (c)(i) and (c)(ii), which explicitly describe social score–related unfair treatment as prohibited in the provided text.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "Can AI be used to predict whether someone will commit a crime based only on their personality?",
+      "answerable": true,
+      "answer": "According to the context, the use of an AI system to predict whether a natural person will commit a criminal offence based solely on their profiling or personality traits and characteristics is prohibited. This prohibition does not apply to AI systems used to support the human assessment of a person's involvement in criminal activity, provided it is based on objective and verifiable facts directly linked to the criminal activity.",
+      "verdict": "GROUNDED",
+      "explanation": "Both claims in the answer are directly and explicitly supported by the context, particularly provision (d), which prohibits AI systems for criminal risk assessment based solely on profiling or personality traits, with the specified exception for human assessment based on objective, verifiable facts.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "Can AI systems collect people's faces from the internet to build facial recognition databases?",
+      "answerable": true,
+      "answer": "No, the context prohibits AI systems from collecting people's faces from the internet to build facial recognition databases through untargeted scraping (provision (e)).",
+      "verdict": "GROUNDED",
+      "explanation": "The context's provision (e) explicitly prohibits AI systems from creating facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage, directly supporting the answer's claim.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "Can AI be used to detect people's emotions at work or in education?",
+      "answerable": true,
+      "answer": "The context states that AI systems can infer emotions of a natural person in workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons.",
+      "verdict": "GROUNDED",
+      "explanation": "The context clause (f) directly describes AI systems inferring emotions in workplace and education institutions with the specified medical/safety exception, so the answer accurately reflects the provided text.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "Can AI infer sensitive personal characteristics from someone's biometric data?",
+      "answerable": true,
+      "answer": "The context explicitly states that biometric categorisation systems which \"categorise individually natural persons based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation\" are prohibited, with a specific exception for labelling or filtering lawfully acquired biometric datasets (such as images) and biometric data categorisation in law enforcement. This indicates such inference is described as the function of these systems and is explicitly regulated/blocked under the framework.",
+      "verdict": "GROUNDED",
+      "explanation": "The context (section g) explicitly prohibits biometric categorisation systems that deduce or infer sensitive attributes like race, political opinions, or sexual orientation, while specifying that the prohibition does not cover labelling/filtering lawfully acquired biometric datasets or categorisation in law enforcement. The answer accurately restates this prohibition and its exact exceptions, and its summary that such inference is \"explicitly regulated/blocked under the framework\" is directly supported by the text.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "When can law enforcement use real-time biometric identification in public places?",
+      "answerable": true,
+      "answer": "According to the context, law enforcement may use real-time remote biometric identification in publicly accessible spaces only when **strictly necessary** for one of the following objectives:\n\n- (i) the targeted search for specific victims of abduction, trafficking in human beings or sexual exploitation of human beings, as well as the search for missing persons;\n- (ii) the prevention of a specific, substantial and imminent threat to the life or physical safety of natural persons or a genuine and present or genuine and foreseeable threat of a terrorist attack;\n- (iii) the localisation or identification of a person suspected of having committed a criminal offence, for the purpose of conducting a criminal investigation or prosecution or executing a criminal penalty for offences referred to in Annex II and punishable in the Member State concerned by a custodial sentence or a detention order for a maximum period of at least four years.\n\nAdditionally, such use shall be deployed **solely to confirm the identity of the specifically targeted individual**, and must take into account:\n- the nature of the situation giving rise to the possible use, in particular the seriousness, probability and scale of the harm that would be caused if the system were not used;\n- the consequences of the use of the system for the rights and freedoms of all persons concerned, in particular the seriousness, probability and scale of those consequences;\n\nand must comply with necessary and proportionate safeguards and conditions under national law, including temporal, geographic and personal limitations. Authorisation requires a completed fundamental rights impact assessment (Article 27) and registration of the system in the EU database (Article 49), unless in duly justified cases of urgency where registration may follow without undue delay. Each use must have prior authorisation from a judicial or independent administrative authority whose decision is binding (with authorisation requested without undue delay, at the latest within 24 hours in urgent cases); if authorisation is rejected, use must stop immediately and all data, results and outputs must be discarded and deleted. No decision producing an adverse legal effect on a person may be based solely on the system's output. Notification to the relevant market surveillance and data protection authorities is also required.",
+      "verdict": "GROUNDED",
+      "explanation": "All claims in the answer are directly supported by the context, accurately reflecting the objectives, safeguards, authorization procedures, and limitations specified in the provided text.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "What situations can justify the use of real-time biometric identification by law enforcement?",
+      "answerable": true,
+      "answer": "According to the context, the use of 'real-time' remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement is justified only when strictly necessary for one of the following objectives:\n\n(i) the targeted search for specific victims of abduction, trafficking in human beings or sexual exploitation of human beings, as well as the search for missing persons;\n\n(ii) the prevention of a specific, substantial and imminent threat to the life or physical safety of natural persons or a genuine and present or genuine and foreseeable threat of a terrorist attack;\n\n(iii) the localisation or identification of a person suspected of having committed a criminal offence, for the purpose of conducting a criminal investigation or prosecution or executing a criminal penalty for offences referred to in Annex II and punishable in the Member State concerned by a custodial sentence or a detention order for a maximum period of at least four years.",
+      "verdict": "GROUNDED",
+      "explanation": "All claims in the answer are directly supported by the context's listed lawful objectives and 'strictly necessary' condition.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "What factors should be considered before using real-time biometric identification in a public place?",
+      "answerable": true,
+      "answer": "The context specifies that before use, the following elements must be taken into account: (a) the nature of the situation giving rise to the possible use, in particular the seriousness, probability and scale of the harm that would be caused if the system were not used; and (b) the consequences of the use of the system for the rights and freedoms of all persons concerned, in particular the seriousness, probability and scale of those consequences.",
+      "verdict": "GROUNDED",
+      "explanation": "The context in paragraph 2 explicitly lists both (a) and (b) as elements that must be taken into account before use, exactly matching the answer.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "What should authorities consider about the potential harm before using a biometric identification system?",
+      "answerable": true,
+      "answer": "Authorities should consider 'the seriousness, probability and scale of the harm that would be caused if the system were not used' (paragraph 2(a) of the context).",
+      "verdict": "GROUNDED",
+      "explanation": "The answer directly quotes and is fully supported by paragraph 2(a) of the context.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "What approval is needed before law enforcement can use real-time biometric identification in public places?",
+      "answerable": true,
+      "answer": "According to the context, a prior authorisation granted by a judicial authority or an independent administrative authority whose decision is binding is required before law enforcement can use real-time remote biometric identification in publicly accessible spaces. In duly justified situations of urgency, the use may commence without this authorisation, provided it is requested without undue delay and at the latest within 24 hours; if authorisation is subsequently rejected, the use must stop immediately and all data, results, and outputs must be discarded and deleted.",
+      "verdict": "GROUNDED",
+      "explanation": "The answer accurately summarizes the authorization requirements and urgency procedures explicitly stated in the context, with no claims contradicting or exceeding the provided text.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "What happens if the use of a real-time biometric identification system is not authorised?",
+      "answerable": true,
+      "answer": "If the authorisation for the use of a 'real-time' remote biometric identification system is rejected, the use shall be stopped with immediate effect and all the data, as well as the results and outputs of that use, shall be immediately discarded and deleted. This is specified in paragraph 3 of the context, which also notes that in urgent situations, the system may be used temporarily without prior authorisation, but such authorisation must be requested without undue delay (at the latest within 24 hours).",
+      "verdict": "GROUNDED",
+      "explanation": "The answer's claims are explicitly supported by paragraph 3 of the context, accurately reflecting both the consequences of a rejected authorisation and the urgent-use provision with a 24-hour request deadline.",
+      "error_stage": null,
+      "error": null,
+      "refusal": false
+    },
+    {
+      "question": "What is the capital of Germany?",
+      "answerable": false,
+      "answer": "I don't know.",
+      "verdict": null,
+      "explanation": null,
+      "error_stage": null,
+      "error": null,
+      "refusal": true
+    },
+    {
+      "question": "What penalties can companies face for using prohibited AI systems?",
+      "answerable": false,
+      "answer": "I don't know",
+      "verdict": null,
+      "explanation": null,
+      "error_stage": null,
+      "error": null,
+      "refusal": true
+    },
+    {
+      "question": "What fines can companies receive for violating AI regulations?",
+      "answerable": false,
+      "answer": "I don't know.",
+      "verdict": null,
+      "explanation": null,
+      "error_stage": null,
+      "error": null,
+      "refusal": true
+    },
+    {
+      "question": "What rights do individuals have when an AI system causes them harm?",
+      "answerable": false,
+      "answer": "I don't know.",
+      "verdict": null,
+      "explanation": null,
+      "error_stage": null,
+      "error": null,
+      "refusal": true
+    },
+    {
+      "question": "Who is responsible for monitoring companies that use AI systems?",
+      "answerable": false,
+      "answer": "I don't know.",
+      "verdict": null,
+      "explanation": null,
+      "error_stage": null,
+      "error": null,
+      "refusal": true
+    }
+  ],
+  "false_refusal_questions": [
+    "How can AI take advantage of a person's vulnerabilities and cause harm?"
+  ]
+}
