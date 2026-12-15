@@ -12,7 +12,10 @@ vector_store/
 # Keep the example configuration file
 !.env.example
 
-# Evaluation outputs
-results/
+# Evaluation outputs (v1 local output folder, repository root only)
+/results/
+
+# Raw downloaded documents (re-downloadable; tracked via data/manifest.json)
+/data/raw/
 
 .streamlit/secrets.toml
